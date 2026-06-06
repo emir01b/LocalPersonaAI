@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+backend/venv/
+
+# Database (STRICTLY IGNORED)
+backend/app/localpersona.db
+*.db
+*.sqlite3
+
+# Uploads (Keep the directory structure but ignore content)
+backend/app/uploads/avatars/*
+!backend/app/uploads/avatars/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.eslintcache
+.stylelintcache
+frontend/.env
+frontend/.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Misc
+*.log
+.gemini/
+inspect_db.py
+inspect_messages.py
+check_gpu.py
+update_db.py
