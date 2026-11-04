@@ -23,7 +23,7 @@ LocalPersona AI, yerel GGUF modellerini kullanarak çalışan, modern ve estetik
 
 1. **Depoyu Klonlayın:**
    ```bash
-   git clone https://github.com/KULLANICI_ADINIZ/LocalPersonaAI.git
+   git clone https://github.com/emir01b/LocalPersonaAI.git
    cd LocalPersonaAI
    ```
 
@@ -31,7 +31,7 @@ LocalPersona AI, yerel GGUF modellerini kullanarak çalışan, modern ve estetik
    ```bash
    cd backend
    python -m venv venv
-   source venv/Scripts/activate  # Windows: venv\Scripts\activate
+   source venv/bin/activate  # Windows PowerShell: .\venv\Scripts\Activate.ps1
    pip install -r requirements.txt
    
    # GPU Desteği İçin (Windows - CUDA 12.4):
